@@ -138,7 +138,7 @@ Defines a new child permission. This annotation is only used in the *@Permission
 
 All these annotations have the same options as their plugin.yml counterparts.
 
-## Appendix
+### Appendix
 Plugin-Annotations uses java 8's repeatable annotation. The follow annotations are repeatable, and their parents follow.
 
 *@Author -> @Authors*
