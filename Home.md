@@ -53,7 +53,7 @@ Defines the human-friendly description for the plugin.
 ```
 
 #### @LoadOn
-Defines the load order of the plugin. (Defaults to PluginLoadOrder.POSTWORLD)
+Defines the load order of the plugin. *(Defaults to PluginLoadOrder.POSTWORLD)*
 ```java
 @LoadOrder(loadOn=PluginLoadOrder.POSTWORLD)
 ```
