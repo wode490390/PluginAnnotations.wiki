@@ -10,24 +10,27 @@ Plugin Annotations is a tool created to help developers who find it tedious to m
 The only prerequisite to using plugin-annotations is to have it as a dependency. If you are using maven this is the same process as adding any other dependency.
 ```xml
 <dependency>
-  <groupId>cn.wode490390.nukkit</groupId>
-  <artifactId>plugin-annotations</artifactId>
-  <version>1.2.2-SNAPSHOT</version>
+  <groupId>com.github.wode490390</groupId>
+  <artifactId>PluginAnnotations</artifactId>
+  <version>v1.2.2-SNAPSHOT</version>
 </dependency>
 ```
-It uses its own unique repository.
+It uses the [JitPack](https://jitpack.io/#wode490390/PluginAnnotations/v1.2.2-SNAPSHOT) repository.
 ```xml
 <repositories>
   <repository>
-    <id>nukkit-plugin-annotations</id>
-    <url>https://maven.pkg.github.com/wode490390/PluginAnnotations/</url>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
   </repository>
 </repositories>
 ```
 If you are using gradle then simple add this to your dependencies block:
 ```groovy
-compileOnly 'cn.wode490390.nukkit:plugin-annotations:1.2.2-SNAPSHOT'
-annotationProcessor 'cn.wode490390.nukkit:plugin-annotations:1.2.2-SNAPSHOT'
+compileOnly 'com.github.wode490390:PluginAnnotations:v1.2.2-SNAPSHOT'
+annotationProcessor 'com.github.wode490390:PluginAnnotations:v1.2.2-SNAPSHOT'
+```
+```groovy
+maven { url 'https://jitpack.io' }
 ```
 These annotations are not required to be in any sort of order, any order depicted here is simply for illustrative purposes.
 
