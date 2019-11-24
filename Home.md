@@ -13,6 +13,7 @@ The only prerequisite to using plugin-annotations is to have it as a dependency.
   <groupId>com.github.wode490390</groupId>
   <artifactId>PluginAnnotations</artifactId>
   <version>v1.2.2-SNAPSHOT</version>
+  <scope>provided</scope>
 </dependency>
 ```
 It uses the [JitPack](https://jitpack.io/#wode490390/PluginAnnotations/v1.2.2-SNAPSHOT) repository.
